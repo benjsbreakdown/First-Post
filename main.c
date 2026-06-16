@@ -393,9 +393,9 @@ int main(void) {
             DrawText(isAnimating ? "Animating..." : "Paused", splitX + 150, 12, 18, GREEN);
 
             // Draw shapes in preview area
-            PushScissorBox(splitX, 45, GetScreenWidth() - splitX, GetScreenHeight() - 45);
+            BeginScissorMode(splitX, 45, GetScreenWidth() - splitX, GetScreenHeight() - 45);
             drawShapes();
-            PopScissorBox();
+            EndScissorMode();
 
         } else {
             // Full screen animation view
